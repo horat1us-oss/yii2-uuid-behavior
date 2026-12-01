@@ -1,6 +1,9 @@
 # Yii2 UUID Behavior
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-uuid-behavior/version)](https://packagist.org/packages/horat1us/yii2-uuid-behavior)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-uuid-behavior/downloads)](https://packagist.org/packages/horat1us/yii2-uuid-behavior)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-uuid-behavior/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-uuid-behavior/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-uuid-behavior/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-uuid-behavior)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-uuid-behavior/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-uuid-behavior)
+[![License](https://poser.pugx.org/horat1us/yii2-uuid-behavior/license)](https://packagist.org/packages/horat1us/yii2-uuid-behavior)
 
 Behavior to generate UUID values (mostly, for ActiveRecord primary key).
 
