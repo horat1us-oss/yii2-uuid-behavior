@@ -21,7 +21,7 @@ class UuidBehaviorTest extends TestCase
 
     public function testEvents(): void
     {
-        $behavior = new UuidBehavior;
+        $behavior = new UuidBehavior();
         $behavior->attributes = [
             base\Model::EVENT_AFTER_VALIDATE => 'afterValidateAttribute',
             base\Model::EVENT_BEFORE_VALIDATE => 'beforeValidateAttribute',
@@ -34,7 +34,7 @@ class UuidBehaviorTest extends TestCase
 
     public function testUnsupportedEvents(): void
     {
-        $behavior = new UuidBehavior;
+        $behavior = new UuidBehavior();
 
         $this->expectException(base\InvalidArgumentException::class);
         $this->expectExceptionMessage("Event UnsupportedEvent is not supported.");
@@ -45,8 +45,7 @@ class UuidBehaviorTest extends TestCase
 
     public function testSettingProperty(): void
     {
-        $sender = new class
-        {
+        $sender = new class {
             /** @var string */
             public $uuid;
         };
@@ -70,8 +69,7 @@ class UuidBehaviorTest extends TestCase
 
     public function testPreserveNonEmptyValue(): void
     {
-        $sender = new class
-        {
+        $sender = new class {
             /** @var string */
             public $uuid = UuidBehaviorTest::TEST_UUID;
         };
